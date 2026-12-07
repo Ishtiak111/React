@@ -1,0 +1,9 @@
+import './userCard.css'
+export default function UserCard({user}){
+    return(
+        <div className="user">
+            <h3>Name: {user.name}</h3>
+            <p>Email: {user.email}</p>
+        </div>
+    )
+}
